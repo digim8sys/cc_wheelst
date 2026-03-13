@@ -1,0 +1,24 @@
+# Virtual Environment
+.venv/
+.venv-m4/
+env/
+venv/
+ENV/
+
+# Python Bytecode (Generated automatically)
+__pycache__/
+*.py[cod]
+.vscode/
+.DS_Store
+
+# Data & Logs (ETL Specific)
+# We keep the folders, but ignore the content
+input/*
+output/*
+logs/*.txt
+!input/.gitkeep
+!output/.gitkeep
+
+# Sensitive Info (API Keys for exchanges)
+.env
+.streamlit
